@@ -561,6 +561,7 @@ run "rescue CLI (fm1_rescue.py): the download mode's ROM, the loader into RAM, t
 if command -v node >/dev/null 2>&1; then
     run "web pages: editor protocol + samples, package builder, update protocol" node web/test_web.mjs
     run "web backup: capture, validation before writes, restore order" node web/test_backup.mjs
+    run "web editor: its copy of fm1backup.js is current (the backup works opened from a file)" python3 web/inline_backup.py --check
 else
     echo "== skip web tests (no node)"
 fi
